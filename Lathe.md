@@ -9,7 +9,7 @@ using Pkg \
 Pkg.add(url="https://github.com/emmettgb/Lathe.jl") \
 You can also enter the Pkg REPL with ] from the Julia REPL, and use: \
 ] \
-add https://github.com/emmettgb/Lathe.jl
+add https://github.com/emmettgb/Lathe.jl \
 **Unstable** \
 To install the unstable version of Lathe, it's as easy as doing above, but switching the branch. \
 using Pkg \
