@@ -1,1 +1,1 @@
-Welcome to the Lathe.jl wiki!
+Hello -- Welcome to the Lathe.jl developer's wiki. There aren't many rules of course, but code flow for Lathe is an essentially part of Lathe. Parts are developed seperately from Lathe.jl, usually with seperate functions, and can still be imported, especially on #Unstable. With that out of the way, you will need to add Lathe Unstable, instead of Lathe from master. Only push commits through Unstable, any future commits to master won't be accepted, as it creates a lot of problems with git-flow.
